@@ -1,0 +1,7 @@
+C:\Users\Vitor\Desktop\Programacao\vetores\bin\Debug\vetores.exe.config
+C:\Users\Vitor\Desktop\Programacao\vetores\bin\Debug\vetores.exe
+C:\Users\Vitor\Desktop\Programacao\vetores\bin\Debug\vetores.pdb
+C:\Users\Vitor\Desktop\Programacao\vetores\obj\Debug\vetores.csproj.AssemblyReference.cache
+C:\Users\Vitor\Desktop\Programacao\vetores\obj\Debug\vetores.csproj.CoreCompileInputs.cache
+C:\Users\Vitor\Desktop\Programacao\vetores\obj\Debug\vetores.exe
+C:\Users\Vitor\Desktop\Programacao\vetores\obj\Debug\vetores.pdb
